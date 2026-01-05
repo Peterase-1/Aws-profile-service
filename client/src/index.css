@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-zinc-700 selection:text-white flex items-center justify-center min-h-screen;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-zinc-900/50 backdrop-blur-xl border border-zinc-800 shadow-2xl;
+  }
+
+  .input-field {
+    @apply w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-4 py-3 text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600 transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply w-full bg-zinc-100 text-zinc-900 font-semibold py-3 rounded-lg hover:bg-white hover:shadow-lg hover:shadow-zinc-500/20 transition-all duration-300 active:scale-[0.98];
+  }
+}
